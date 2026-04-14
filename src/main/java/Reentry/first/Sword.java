@@ -4,7 +4,7 @@ public class Sword {
 
 
     int a;
-    int b; 
+    int b;
 
 
 
